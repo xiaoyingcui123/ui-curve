@@ -1,0 +1,14 @@
+# Ignore everything by default (no data, models, figures, or outputs)
+*
+
+# Allow traversing subdirectories so nested .py files can be tracked
+!*/
+
+# Allow ONLY Python source code, this .gitignore, and README.md
+!*.py
+!.gitignore
+!README.md
+
+# Always ignore Python caches and checkpoints
+__pycache__/
+.ipynb_checkpoints/
